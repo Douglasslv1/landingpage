@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+
+  font-style: normal;
+  background-color: black;
+}
+
+.Boddy {
+  display: flex;
+  margin-inline: 20%;
+  justify-content: center;
+  margin: 5%;
+  padding: 0.5%;
+  border-radius: 20px;
+  width: 90%;
+  margin-bottom: 10px;
+}
+
+.Sumary {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 5%;
+  justify-content: center;
+  width: 30%;
+}
+
+.Sumary h1 {
+  font-size: 90px;
+  display: flex;
+  margin: 0;
+  margin-bottom: 10%;
+  font-weight: 400;
+}
+
+.Sumary h3 {
+  font-size: 22px;
+  font-weight: 200;
+}
+
+
+img {
+  width: 430px;
+  border-radius: 20px 0 20px 0;
+
+}
+
+.Avatar {
+  position: relative;
+  width: 430px;
+  height: 570px;
+  overflow: hidden;
+  box-shadow: 0 0 20px #ffffff;
+  animation: glowPulse 3s ease-in-out infinite;
+  border-radius: 20px 0 20px 0;
+}
+
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 10px #ffffff, 0 0 20px #ffffff;
+  }
+  50% {
+    box-shadow: 0 0 30px #ffffff, 0 0 60px #ffffff;
+  }
+  100% {
+    box-shadow: 0 0 10px #ffffff, 0 0 20px #ffffff;
+  }
+}
+.button {
+  height: 45px;
+  width: 200px;
+  position: relative;
+  background-color: transparent;
+  cursor: pointer;
+  border: 2px solid #252525;
+  overflow: hidden;
+  border-radius: 10px;
+  color: #ffffff;
+  transition: all 0.5s ease-in-out;
+}
+
+.btn_txt {
+  z-index: 1;
+  font-weight: 300;
+  letter-spacing: 4px;
+}
+
+.type1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: all 0.5s ease-in-out;
+  background-color: #333;
+  border-radius: 30px;
+  visibility: hidden;
+  height: 10px;
+  width: 10px;
+  z-index: -1;
+}
+
+.button:hover {
+  box-shadow: 1px 1px 200px #252525;
+  color: #fff;
+  border: none;
+}
+
+.type1:hover::after {
+  visibility: visible;
+  transform: scale(100) translateX(2px);
+}
+
+.Tecnology{
+  display: flex;
+  flex-direction: inline;
+}
+
+.Tecnology h3{
+  color: white;
+  padding-inline: 20px;
+  font-weight: 200;
+  margin: 0;
+}
+
+.Tecnology h3:hover{
+  scale: 1.1;
+  color: yellow;
+  transition: 0.5s;
+  cursor: pointer;
+}
